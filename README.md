@@ -1,6 +1,6 @@
 # Snort 3 Intrusion Detection Lab
 
-A personal cybersecurity diploma lab on writing and interpreting Snort 3 alerts. I used local lab traffic to observe how protocol inspection, file identification, and simple detection thresholds turn network activity into events an analyst can review.
+ I used local lab traffic to observe how protocol inspection, file identification, and simple detection thresholds turn network activity into events an analyst can review.
 
 ## What I tested
 
