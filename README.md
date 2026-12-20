@@ -35,3 +35,7 @@ These are abbreviated labels and rule IDs from the lab write-up. Addresses, port
 ## Scope and limitations
 
 This is a write-up of a completed personal lab, not a production ruleset or a claim about real attacks. It does not include raw packet captures, organisation data, or instructor handouts. The example IDs show which rule fired; the alert still needs context and investigation.
+
+## Evidence
+
+[See the original lab screenshots and what each one demonstrates.](evidence/README.md)
